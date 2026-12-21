@@ -29,4 +29,4 @@ jobs:
       # `pr-title.yml` runs on `pull_request` for exactly that reason and reports normally;
       # see the comment at the top of it. No bypass, no personal access token and no GitHub
       # App are needed.
-      - uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 # v5
+      - uses: googleapis/release-please-action@551209b7dd10cb61b2fbcdce28aa097d1e689759 # v5
