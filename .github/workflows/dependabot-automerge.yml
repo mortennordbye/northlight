@@ -10,7 +10,7 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
-    uses: mortennordbye/.github/.github/workflows/dependabot-automerge.yml@f4772051702542c8db5190ad8cae097590b08830 # v1
+    uses: mortennordbye/.github/.github/workflows/dependabot-automerge.yml@a8fa674fb88eb9c38a19c61acdd82bb4b5a89a37 # v1.1.0
     with:
       allow-major: true
     secrets: inherit
