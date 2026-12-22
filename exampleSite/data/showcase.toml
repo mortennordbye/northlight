@@ -16,9 +16,3 @@
 # Nothing here is fetched at build time or by the reader — the card is the four values
 # below and nothing else. That keeps the promise the theme makes everywhere else: no
 # third-party requests unless a site asks for them.
-
-[[sites]]
-  name = "blog.nordbye.it"
-  url = "https://blog.nordbye.it"
-  author = "Morten Victor Nordbye"
-  description = "Kubernetes, cloud infrastructure and homelab notes, written from the things that actually broke."

@@ -3,9 +3,8 @@ title: "Showcase"
 description: "Sites running Northlight. Add yours."
 ---
 
-Every site below is built with this theme. If yours is too, add it — the list is only
-useful if it is other people's work as well as the author's, and seeing a theme running
-on real content is worth more than any screenshot.
+This page lists sites that are built with the theme. The list is empty now, and yours can be
+the first. A theme that runs on real content shows more than a screenshot does.
 
 ## Adding your site
 
