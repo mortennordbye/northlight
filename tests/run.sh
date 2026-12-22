@@ -785,8 +785,11 @@ assert_count "$WANT" "$XREL" "every showcase link is marked as leaving the site"
 
 # The cards reuse the theme's classes rather than growing a second card style beside it,
 # which is the whole reason this page needs no CSS of its own.
-assert_grep 'class=card-grid' "$SHOWCASE" "showcase cards use the theme card grid"
-assert_grep 'class=meta-line' "$SHOWCASE" "showcase cards carry the author line"
+# An empty list renders no grid, so there is no card to check.
+if [ "$WANT" -gt 0 ]; then
+  assert_grep 'class=card-grid' "$SHOWCASE" "showcase cards use the theme card grid"
+  assert_grep 'class=meta-line' "$SHOWCASE" "showcase cards carry the author line"
+fi
 
 # Without the menu entry the page exists and nothing links to it.
 assert_grep '>Showcase<' "$PUBLIC/index.html" "the showcase is in the main menu"
