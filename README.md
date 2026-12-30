@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="exampleSite/static/favicon.svg" alt="" width="112" height="112">
+<img src="https://raw.githubusercontent.com/mortennordbye/northlight/main/exampleSite/static/favicon.svg" alt="" width="112" height="112">
 
 # Northlight
 
