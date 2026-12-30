@@ -1,0 +1,5 @@
+# Hugo reads the supported versions here. Keep min in step with min_version in theme.toml.
+[module]
+  [module.hugoVersion]
+    extended = true
+    min = "0.164.0"
